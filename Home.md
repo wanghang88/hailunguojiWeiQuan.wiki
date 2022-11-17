@@ -1,1 +1,1 @@
-Welcome to the hailunguojiWeiQuan wiki!
+[景瑞维权信息汇总](https://github.com/ZGreMount/JingRuiTianFuBingJiang/wiki/%E6%99%AF%E7%91%9E%E7%BB%B4%E6%9D%83%E4%BF%A1%E6%81%AF%E6%B1%87%E6%80%BB)
